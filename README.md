@@ -33,10 +33,10 @@ These names represent overlapping parts of the same physical registers. Writing 
 | `mov ax, 0x1122` | `0x123456789ABC1122` |
 | `mov eax, 0xAABBCCDD` | `0x00000000AABBCCDD` |
 
-![Initial RAX value](docs/screenshots/01_register_initial.webp)
-![AL modification](docs/screenshots/02_register_AL.webp)
-![AX modification](docs/screenshots/03_register_AX.webp)
-![EAX modification](docs/screenshots/04_register_EAX.webp)
+![Initial RAX value](docs/screenshots/part1.register/1register.png)
+![AL modification](docs/screenshots/part1.register/2register.png)
+![AX modification](docs/screenshots/part1.register/3register.png)
+![EAX modification](docs/screenshots/part1.register/4register.png)
 
 ### Special-purpose and segment registers
 
@@ -82,13 +82,13 @@ The base is the array's starting address, the index selects an element, the scal
 
 Each retrieved value was saved to a separate `dq` result variable. The SASM debugger and memory display showed `10, 10, 30, 20, 30, 50`.
 
-![Direct memory access](docs/screenshots/05_direct.webp)
-![Indirect memory access](docs/screenshots/06_indirect.webp)
-![Indexed memory access](docs/screenshots/07_indexed.webp)
-![Second array element](docs/screenshots/08_second.webp)
-![Third array element](docs/screenshots/09_third.webp)
-![Fifth array element](docs/screenshots/10_fifth.webp)
-![Saved array values in memory](docs/screenshots/11_memory_results.webp)
+![Direct memory access](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111244.png)
+![Indirect memory access](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111317.png)
+![Indexed memory access](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111334.png)
+![Second array element](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111349.png)
+![Third array element](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111414.png)
+![Fifth array element](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111430.png)
+![Saved array values in memory](docs/screenshots/part2.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20111920.png)
 
 ## 4. Processor Flags
 
@@ -107,9 +107,9 @@ The processor uses status flags to describe arithmetic results.
 
 The first subtraction gives zero and therefore sets ZF. The second subtracts a larger unsigned number from a smaller one, which causes a borrow and sets CF; its high result bit also sets SF. Signed 8-bit integers have a maximum value of 127. Adding one gives the bit pattern `0x80`, interpreted as −128, so OF is set. CF and OF describe **different** kinds of overflow: unsigned and signed.
 
-![Zero Flag](docs/screenshots/12_zero_flag.webp)
-![Carry and Sign Flags](docs/screenshots/13_carry_sign_flags.webp)
-![Overflow Flag](docs/screenshots/14_overflow_flag.webp)
+![Zero Flag](docs/screenshots/part3.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112203.png)
+![Carry and Sign Flags](docs/screenshots/part3.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112221.png)
+![Overflow Flag](docs/screenshots/part3.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112235.png)
 
 ## 5. Bitwise Operations
 
@@ -126,10 +126,10 @@ The experiment uses `bit_a = 0x3C` (`00111100`) and `bit_b = 0x0F` (`00001111`).
 
 The results were saved to `and_result`, `or_result`, `xor_result`, and `not_result`.
 
-![AND result](docs/screenshots/15_bitwise_AND.webp)
-![OR result](docs/screenshots/16_bitwise_OR.webp)
-![XOR result](docs/screenshots/17_bitwise_XOR.webp)
-![NOT result](docs/screenshots/18_bitwise_NOT.webp)
+![AND result](docs/screenshots/part4.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112700.png)
+![OR result](docs/screenshots/part4.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112714.png)
+![XOR result](docs/screenshots/part4.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112729.png)
+![NOT result](docs/screenshots/part4.register/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-22%20112739.png)
 
 ## 6. Verification
 
@@ -162,7 +162,7 @@ assignment2-register-analyzer/
 │   └── register_analyzer.asm
 ├── docs/
 │   └── screenshots/
-│       └── 01...18 (SASM evidence)
+│       └── part1.register/ ... part4.register/ (18 screenshots)
 ├── README.md
 └── .gitignore
 ```
