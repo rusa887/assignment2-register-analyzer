@@ -1,0 +1,9 @@
+*.o
+*.obj
+*.exe
+*.out
+*.lst
+*.map
+*.bak
+*.tmp
+.sasm/
